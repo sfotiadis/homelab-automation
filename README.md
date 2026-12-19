@@ -28,6 +28,14 @@ Core infrastructure includes DNS servers, a Kubernetes cluster, load balancing w
 
 **Total Resources:** 9 VMs | 42 vCPUs | 92 GB RAM | 520 GB Storage
 
+## Architecture Decisions
+
+Significant decisions are documented as [Architecture Decision Records](https://adr.github.io/), each in the repository of the layer it affects.
+
+| ADR | Decision | Layer |
+|-----|----------|-------|
+| [ADR-0001](docs/adr/0001-single-physical-host.md) | The homelab runs on a single physical host | Infrastructure |
+
 ## Repository Structure
 
 ```
@@ -86,5 +94,6 @@ Core infrastructure includes DNS servers, a Kubernetes cluster, load balancing w
 │       └── requirements.yml          # Ansible Galaxy requirements
 │
 └── docs/
+    ├── adr/                          # Architecture Decision Records
     └── dns-dynamic-updates.md        # ExternalDNS + BIND9 RFC2136 guide
 ```
