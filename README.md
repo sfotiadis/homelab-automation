@@ -35,6 +35,8 @@ Significant decisions are documented as [Architecture Decision Records](https://
 | ADR | Decision | Layer |
 |-----|----------|-------|
 | [ADR-0001](docs/adr/0001-single-physical-host.md) | The homelab runs on a single physical host | Infrastructure |
+| [ADR-0002](docs/adr/0002-staging-cluster-on-the-same-host.md) | A small, permanent staging cluster on the same host | Infrastructure |
+| [ADR-0003](docs/adr/0003-talos-linux-as-node-os.md) | Talos Linux as node operating system, staging first | Infrastructure |
 
 ## Repository Structure
 
